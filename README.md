@@ -1,6 +1,6 @@
-# muelitas-landing
+# dental-kaizen-landing
 
-Landing page de Dental Kaizen, clínica dentista del Dr. Muelitas Axpuaca: https://cljuarez97.github.io/muelitas-landing/
+Landing page de Dental Kaizen, clínica dentista del Dr. Muelitas Axpuaca: https://cljuarez97.github.io/dental-kaizen-landing/
 
 Astro 7 estático, CSS propio y tipografías autohospedadas. Misma estructura que `alaria-landing`, con identidad propia.
 
