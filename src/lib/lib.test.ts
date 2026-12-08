@@ -6,8 +6,8 @@ import { href, whatsappUrl } from './url';
 
 describe('url', () => {
   it('respeta la base del sitio', () => {
-    expect(href('/privacidad/', '/dental-kaizen-landing')).toBe('/dental-kaizen-landing/privacidad/');
-    expect(href('/', '/dental-kaizen-landing/')).toBe('/dental-kaizen-landing/');
+    expect(href('/privacidad/', '/dental-kaizen')).toBe('/dental-kaizen/privacidad/');
+    expect(href('/', '/dental-kaizen/')).toBe('/dental-kaizen/');
   });
   it('arma el enlace de WhatsApp con el número de la clínica', () => {
     expect(whatsappUrl(clinic.phoneE164, 'Hola & adiós')).toBe('https://wa.me/50237245564?text=Hola%20%26%20adi%C3%B3s');
